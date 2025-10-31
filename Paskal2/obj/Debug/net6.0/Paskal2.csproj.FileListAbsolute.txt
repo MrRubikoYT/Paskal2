@@ -1,0 +1,14 @@
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\Paskal2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\Paskal2.AssemblyInfoInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\Paskal2.AssemblyInfo.cs
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\Paskal2.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\bin\Debug\net6.0\Paskal2.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\bin\Debug\net6.0\Paskal2.deps.json
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\bin\Debug\net6.0\Paskal2.runtimeconfig.json
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\bin\Debug\net6.0\Paskal2.dll
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\bin\Debug\net6.0\Paskal2.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\Paskal2.dll
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\refint\Paskal2.dll
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\Paskal2.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\Paskal2.genruntimeconfig.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\Paskal2\Paskal2\obj\Debug\net6.0\ref\Paskal2.dll
